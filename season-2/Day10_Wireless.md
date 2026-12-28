@@ -1,8 +1,4 @@
-
-
-# Wireless and Mobile Security
-
-**File:** `S2Day10Wireless.md`
+# Day 10 - Wireless and Mobile Security
 
 # 1. Introduction to Wireless Networks
 
